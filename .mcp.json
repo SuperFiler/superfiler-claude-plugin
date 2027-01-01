@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "superfiler": {
+      "type": "http",
+      "url": "https://practice.superfiler.co.uk/api/mcp"
+    }
+  }
+}
