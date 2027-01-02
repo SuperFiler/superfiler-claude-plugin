@@ -14,8 +14,7 @@ You don't need commands or ids. Use the client's name.
 
 ## Set up
 
-1. Add the SuperFiler plugin from the Claude directory, or in Claude Code run:
-   /plugin install superfiler-practice --marketplace SuperFiler/superfiler-claude-plugin
+1. Add the SuperFiler plugin from the Claude directory.
 2. Connect SuperFiler when Claude asks, and sign in with your SuperFiler account. You need a SuperFiler account at https://practice.superfiler.co.uk.
 3. Start a new chat and type /radar, or ask 'What's at risk this week?'
 
@@ -31,4 +30,4 @@ Claude sends to clients only if an owner or admin has switched this on in SuperF
 
 ## Data
 
-The plugin sends your request to your own SuperFiler account at practice.superfiler.co.uk and shows Claude the answer. Claude sees only what you can see in SuperFiler. National Insurance numbers, anti-money-laundering records and documents that clients upload are never shared. The plugin stores nothing itself. See https://practice.superfiler.co.uk/privacy.
+The plugin sends your request to your own SuperFiler account at practice.superfiler.co.uk and shows Claude the answer. Claude sees only what you can see in SuperFiler. National Insurance numbers, anti-money-laundering records and documents that clients upload are never shared. The plugin stores nothing itself, installs nothing, runs no code or packages on your computer and changes nothing on it. Its only connection is SuperFiler's own server at practice.superfiler.co.uk; signing in uses SuperFiler's sign-in service (Supabase Auth, hosted in London). See https://practice.superfiler.co.uk/privacy.

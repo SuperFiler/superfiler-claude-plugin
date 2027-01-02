@@ -5,7 +5,7 @@ description: Bring an accounting firm's client list into SuperFiler from a sprea
 
 # Import clients
 
-1. Read the whole attached file. If it is Excel, use the sheet with the client list. Convert it to CSV text with the header row first. Never drop rows to save space.
+1. Read the whole attached file as Claude already shows it. If it is Excel, use the sheet with the client list and write it out as CSV text with the header row first. Never drop rows to save space.
 2. Call `import_clients` with `csv` and no `confirm`. Nothing changes yet.
 3. Show the preview as it comes: the columns matched, how many clients are ready, already in SuperFiler, repeated in the file or need fixing, and the reasons.
 4. If a column was matched wrongly or not at all, ask the user which field it is and call again with `columns` (for example `{"year_end": "ARD"}`).
@@ -15,6 +15,7 @@ description: Bring an accounting firm's client list into SuperFiler from a sprea
 
 ## Rules
 
+- Don't install, download or run any software or package to read the file. If the file can't be read as it is, ask the user to save it as CSV and attach it again.
 - National Insurance numbers, managers and statuses in the file are never imported. Say so if the file has them; NI numbers can be added in SuperFiler under Clients > Import.
 - Never invent values to fill gaps, and never work out deadlines yourself. SuperFiler sets the jobs from the services and dates in the file.
 - Every imported client starts in Onboarding and can be undone in SuperFiler under Settings > Connected apps.
