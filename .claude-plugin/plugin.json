@@ -1,7 +1,7 @@
 {
   "name": "superfiler-practice",
   "displayName": "SuperFiler for accounting practices",
-  "version": "2.3.0",
+  "version": "2.4.0",
   "description": "Run your accounting practice from a conversation: import your client list, see what is at risk, find out who is holding you up, brief yourself on a client, start a job, and turn notes into tasks. Works with your SuperFiler account.",
   "author": {
     "name": "SuperFiler",
